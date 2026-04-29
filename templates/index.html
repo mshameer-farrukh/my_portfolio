@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shameer Farrukh | Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        /* --- MIDNIGHT TECH THEME --- */
+        :root {
+            --bg-main: #0f172a;
+            --bg-surface: #1e293b;
+            --text-primary: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-glow: rgba(56, 189, 248, 0.3);
+            --border-color: #334155;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+            padding-top: 60px;
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+        }
+
+        /* Navbar with Glassmorphism */
+        .glass-nav {
+            background-color: rgba(15, 23, 42, 0.85) !important;
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .hero-section {
+            background: radial-gradient(circle at top left, #1e1b4b 0%, var(--bg-main) 100%);
+            padding: 90px 0 80px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        /* --- REDESIGNED CARDS --- */
+        .project-card, .info-card, .service-card {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-color) !important;
+            border-radius: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .project-card:hover, .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px var(--accent-glow) !important;
+            border-color: var(--accent) !important;
+        }
+
+        .info-card {
+            border-left: 4px solid var(--accent) !important;
+        }
+        .info-card:hover {
+            transform: translateX(8px);
+            background-color: #273549;
+        }
+
+        /* Custom Badges */
+        .skill-badge {
+            font-size: 0.90rem;
+            padding: 8px 16px;
+            margin: 5px;
+            background-color: rgba(56, 189, 248, 0.1);
+            color: var(--accent);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 8px;
+            display: inline-block;
+            transition: all 0.2s ease;
+        }
+        .skill-badge:hover {
+            background-color: var(--accent);
+            color: #fff;
+        }
+
+        .tech-badge {
+            background-color: #334155;
+            color: var(--text-primary);
+            font-weight: normal;
+        }
+
+        /* Profile Image */
+        .profile-img-main {
+            width: 280px;
+            height: 280px;
+            object-fit: cover;
+            border: 6px solid var(--bg-surface);
+            box-shadow: 0 0 40px var(--accent-glow);
+        }
+
+        /* Custom Text Colors */
+        .text-accent { color: var(--accent) !important; }
+        .text-soft { color: var(--text-muted) !important; }
+
+        .btn-accent {
+            background-color: var(--accent);
+            color: #000;
+            font-weight: 600;
+            border: none;
+        }
+        .btn-accent:hover {
+            background-color: #0ea5e9;
+            color: #000;
+        }
+
+        .list-icon {
+            font-size: 1.2rem;
+            vertical-align: middle;
+        }
+
+        /* NEW: Clickable Image Hover Effect */
+        .clickable-img {
+            position: relative;
+            cursor: pointer;
+            display: block;
+        }
+        .clickable-img::after {
+            content: '\F68B'; /* Bootstrap zoom-in icon */
+            font-family: "bootstrap-icons";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 2.5rem;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+        .clickable-img:hover::after {
+            opacity: 1;
+        }
+        .clickable-img img {
+            transition: opacity 0.3s ease;
+        }
+        .clickable-img:hover img {
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-dark fixed-top py-2 glass-nav">
+        <div class="container d-flex flex-wrap justify-content-center justify-content-md-between align-items-center">
+            <a class="navbar-brand fw-bold mb-2 mb-md-0" href="#" style="color: var(--text-primary);">Shameer Farrukh</a>
+
+            <div class="d-flex align-items-center flex-wrap justify-content-center text-light" style="font-size: 0.9rem;">
+                <span class="me-3 mb-2 mb-md-0 text-soft">
+                    <i class="bi bi-envelope-fill text-accent me-1"></i> shameerfarrukh883@gmail.com
+                </span>
+                <span class="me-3 mb-2 mb-md-0 text-soft">
+                    <i class="bi bi-whatsapp text-success me-1"></i> +92 325 4122903
+                </span>
+                <a href="https://www.linkedin.com/in/muhammad-shameer-40516b373?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="btn btn-accent btn-sm rounded px-3 mb-2 mb-md-0" target="_blank">
+                    <i class="bi bi-linkedin me-1"></i> LinkedIn
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center justify-content-between">
+
+                <div class="col-lg-7 order-2 order-lg-1 text-center text-lg-start mt-5 mt-lg-0">
+                    <h1 class="display-4 fw-bold mb-2" style="color: var(--text-primary);"> I'm <span class="text-accent">Shameer Farrukh</span></h1>
+                    <h2 class="h5 mb-4 text-soft">Founder of Code Man Services & AI Student at UCP</h2>
+
+                    <p class="lead mb-4" style="color: #cbd5e1;">Building predictive machine learning models, dynamic web platforms, and efficient desktop applications to solve real-world problems.</p>
+
+                    <div class="d-flex flex-column gap-3">
+                        <div class="p-3 info-card text-start w-100 shadow-lg">
+                            <h6 class="fw-bold mb-1" style="color: var(--text-primary);"><i class="bi bi-cloud-check-fill text-accent me-2"></i>SaaS Developer</h6>
+                            <p class="mb-0 small text-soft">Creator of a comprehensive <strong>Academy Management SaaS</strong> platform that automates complex fee logic, student record tracking, and attendance for educational institutions.</p>
+                        </div>
+
+                        <div class="p-3 info-card text-start w-100 shadow-lg" style="border-left-color: #8b5cf6 !important;">
+                            <h6 class="fw-bold mb-1" style="color: var(--text-primary);"><i class="bi bi-laptop me-2" style="color: #8b5cf6;"></i>Software Solutions & Education</h6>
+                            <p class="mb-0 small text-soft">Through Code Man Services, I deliver custom web and desktop applications. I am also passionate about teaching <strong>Python, Flask, Django, and C++</strong> to fellow developers.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 order-1 order-lg-2 text-center">
+                    <img src="{{ url_for('static', filename='prof_pic.jpeg') }}" alt="Shameer Farrukh" class="rounded-circle profile-img-main">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container text-center">
+            <h3 class="fw-bold mb-4">Technical Stack</h3>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="d-flex flex-wrap justify-content-center">
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">Flask</span>
+                        <span class="skill-badge">Django</span>
+                        <span class="skill-badge">C++</span>
+                        <span class="skill-badge">Tkinter</span>
+                        <span class="skill-badge">Machine Learning</span>
+                        <span class="skill-badge">Web Development</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="background-color: #0b1120; border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <h3 class="text-center fw-bold mb-5">Services & Education</h3>
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-md-6 col-lg-5">
+                    <div class="service-card shadow-lg h-100 p-4">
+                        <h4 class="fw-bold mb-4" style="color: var(--accent);">
+                            <i class="bi bi-briefcase-fill me-2"></i>Services Offered
+                        </h4>
+                        <ul class="list-unstyled text-soft mb-0">
+                            <li class="mb-3 d-flex align-items-start">
+                                <i class="bi bi-check2-square text-accent list-icon me-3"></i>
+                                <div><strong>Web Development:</strong> Building robust, dynamic, and responsive web platforms.</div>
+                            </li>
+                            <li class="mb-3 d-flex align-items-start">
+                                <i class="bi bi-check2-square text-accent list-icon me-3"></i>
+                                <div><strong>Machine Learning Prediction Models:</strong> Developing intelligent models to forecast and analyze data.</div>
+                            </li>
+                            <li class="d-flex align-items-start">
+                                <i class="bi bi-check2-square text-accent list-icon me-3"></i>
+                                <div><strong>Desktop Applications:</strong> Creating custom desktop software tailored to your specific business needs.</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-5">
+                    <div class="service-card shadow-lg h-100 p-4" style="border-color: #8b5cf6 !important;">
+                        <h4 class="fw-bold mb-4" style="color: #8b5cf6;">
+                            <i class="bi bi-mortarboard-fill me-2"></i>Courses I Teach
+                        </h4>
+                        <ul class="list-unstyled text-soft mb-0">
+                            <li class="mb-3 d-flex align-items-start">
+                                <i class="bi bi-code-slash list-icon me-3" style="color: #8b5cf6;"></i>
+                                <div><strong>Core Programming:</strong> Deep dive into Python and C++ fundamentals and advanced logic.</div>
+                            </li>
+                            <li class="mb-3 d-flex align-items-start">
+                                <i class="bi bi-code-slash list-icon me-3" style="color: #8b5cf6;"></i>
+                                <div><strong>Backend Frameworks:</strong> Server-side development using Flask and Django.</div>
+                            </li>
+                            <li class="d-flex align-items-start">
+                                <i class="bi bi-code-slash list-icon me-3" style="color: #8b5cf6;"></i>
+                                <div><strong>Web Development:</strong> Comprehensive training covering modern web development standards.</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="projects" style="background-color: var(--bg-main); border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <h3 class="text-center fw-bold mb-5">Featured Work</h3>
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-md-6 col-lg-5">
+                    <div class="card project-card shadow-lg h-100 position-relative overflow-hidden">
+                        <div class="position-absolute top-0 end-0 p-3 z-3">
+                            <span class="badge bg-primary shadow" style="font-size: 0.75rem; background-color: var(--accent) !important; color: #000;">SaaS Product</span>
+                        </div>
+
+                        <div class="bg-black">
+                            <video class="w-100" style="border-bottom: 1px solid var(--border-color); aspect-ratio: 16/9; object-fit: cover;" controls preload="metadata">
+                                <source src="{{ url_for('static', filename='new-vid-2.webm') }}" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <div class="card-body pt-4">
+                            <h5 class="card-title fw-bold" style="color: var(--text-primary);">Academy Management System</h5>
+                            <p class="card-text small text-soft mt-2">A fully functional SaaS platform built for educational institutions. It features an intelligent database architecture that automatically allocates fees based on specific class selections, streamlining the entire administrative workflow.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-4 pt-0">
+                            <span class="badge tech-badge">Flask</span>
+                            <span class="badge tech-badge">SQLite</span>
+                            <span class="badge tech-badge">Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-5">
+                    <div class="card project-card shadow-lg h-100 overflow-hidden">
+
+                        <div class="bg-black clickable-img" data-bs-toggle="modal" data-bs-target="#imageModal">
+                            <img src="{{ url_for('static', filename='WhatsApp Image 2026-04-28 at 10.45.09 PM.jpeg') }}" alt="Code Man Services" class="w-100" style="border-bottom: 1px solid var(--border-color); aspect-ratio: 16/9; object-fit: cover;">
+                        </div>
+
+                        <div class="card-body pt-4">
+                            <h5 class="card-title fw-bold" style="color: var(--text-primary);">Code Man Services Platform</h5>
+                            <h6 class="card-subtitle mb-3" style="color: var(--accent);">Web & Software Hub</h6>
+                            <p class="card-text small text-soft mt-3">The official platform for my software house, showcasing our offerings in predictive ML modeling, tailored web applications, and custom desktop software.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-4">
+                            <span class="badge tech-badge">Python</span>
+                            <span class="badge tech-badge">Web Dev</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-header border-0 p-0 justify-content-end">
+                    <button type="button" class="btn-close btn-close-white fs-4 m-3" data-bs-dismiss="modal" aria-label="Close" style="background-color: rgba(0,0,0,0.5); border-radius: 50%; padding: 10px;"></button>
+                </div>
+                <div class="modal-body text-center p-0">
+                    <img src="{{ url_for('static', filename='WhatsApp Image 2026-04-28 at 10.45.09 PM.jpeg') }}" alt="Code Man Services Full" class="img-fluid rounded shadow-lg border" style="border-color: var(--border-color) !important;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-4" style="background-color: #0b1120; border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <p class="mb-0 small text-soft">&copy; 2026 Code Man Services | Shameer Farrukh. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
